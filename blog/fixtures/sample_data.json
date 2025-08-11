@@ -1,0 +1,134 @@
+[
+  {
+    "model": "blog.category",
+    "pk": 1,
+    "fields": {
+      "name": "Technology",
+      "slug": "technology"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 2,
+    "fields": {
+      "name": "Travel",
+      "slug": "travel"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 3,
+    "fields": {
+      "name": "Food",
+      "slug": "food"
+    }
+  },
+  {
+    "model": "blog.tag",
+    "pk": 1,
+    "fields": {
+      "name": "Python",
+      "slug": "python"
+    }
+  },
+  {
+    "model": "blog.tag",
+    "pk": 2,
+    "fields": {
+      "name": "Django",
+      "slug": "django"
+    }
+  },
+  {
+    "model": "blog.tag",
+    "pk": 3,
+    "fields": {
+      "name": "Recipes",
+      "slug": "recipes"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$sample$samplehashedpassword==",
+      "last_login": null,
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "Site",
+      "last_name": "Admin",
+      "email": "admin@example.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2025-01-01T12:00:00Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 1,
+    "fields": {
+      "author": 1,
+      "title": "Getting Started with Django",
+      "slug": "getting-started-with-django",
+      "content": "<p>This is a sample post about how to start using Django for web development.</p>",
+      "category": 1,
+      "tags": [1, 2],
+      "image": "posts/post1.jpg",
+      "thumbnail": "posts/thumbnails/thumbnail1.jpg",
+      "published": true,
+      "created_at": "2025-01-02T10:00:00Z",
+      "updated_at": "2025-01-02T10:00:00Z",
+      "views": 12
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 2,
+    "fields": {
+      "author": 1,
+      "title": "Top 10 Python Libraries in 2025",
+      "slug": "top-10-python-libraries-in-2025",
+      "content": "<p>A quick overview of the most popular Python libraries this year.</p>",
+      "category": 1,
+      "tags": [1],
+      "image": "posts/post2.jpg",
+      "thumbnail": "posts/thumbnails/thumbnail2.jpg",
+      "published": true,
+      "created_at": "2025-01-03T10:00:00Z",
+      "updated_at": "2025-01-03T10:00:00Z",
+      "views": 30
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 3,
+    "fields": {
+      "author": 1,
+      "title": "My Favorite Pasta Recipe",
+      "slug": "my-favorite-pasta-recipe",
+      "content": "<p>Learn how to make a delicious pasta from scratch with this simple recipe.</p>",
+      "category": 3,
+      "tags": [3],
+      "image": "posts/pasta.jpg",
+      "thumbnail": "posts/thumbnails/thumbnail3.jpg",
+      "published": true,
+      "created_at": "2025-01-04T10:00:00Z",
+      "updated_at": "2025-01-04T10:00:00Z",
+      "views": 22
+    }
+  },
+  {
+    "model": "blog.comment",
+    "pk": 1,
+    "fields": {
+      "post": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "body": "Thanks for this tutorial, really helped me get started!",
+      "created_at": "2025-01-05T12:00:00Z",
+      "is_approved": true
+    }
+  }
+]
